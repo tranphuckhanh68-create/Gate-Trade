@@ -1,6 +1,6 @@
 # Gate Trade
 
-Design token của file Figma GateTrade: màu, chữ, khoảng cách, bo góc và lưới cho giao diện web Gate sau khi đổi thương hiệu. Lấy từ trang Foundation ngày 24/12/2026.
+Design token của file Figma GateTrade: màu, chữ, khoảng cách, bo góc và lưới cho giao diện web Gate sau khi đổi thương hiệu. Lấy từ trang Foundation.
 
 Đây là repo của dự án portfolio, không phải kho mã nguồn chính thức của Gate. Tên và logo Gate thuộc về Gate.
 
